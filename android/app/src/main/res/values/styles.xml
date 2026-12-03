@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema da janela enquanto o app abre, com o modo escuro do celular desligado -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <!-- Mostra a tela de abertura. Some sozinha quando o Flutter desenha
+             o primeiro quadro -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <!-- Tema da janela do Android desde a abertura: define a cor de fundo
+         enquanto a interface do Flutter carrega e atrás dela durante o uso. -->
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+</resources>

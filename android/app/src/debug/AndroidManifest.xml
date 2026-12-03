@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- A permissão de INTERNET é necessária durante o desenvolvimento: a
+         ferramenta do Flutter a usa para conversar com o app em execução
+         (pontos de parada, hot reload etc.).
+    -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+</manifest>

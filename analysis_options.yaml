@@ -1,0 +1,19 @@
+# Configura o analisador do Dart, que verifica erros, avisos e boas práticas
+# no código. Rode manualmente com:  flutter analyze
+
+# Ativa o conjunto recomendado de regras para apps Flutter.
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  # Aqui é possível ligar ou desligar regras específicas. Para ignorar uma
+  # regra em uma única linha, use o comentário `// ignore: nome_da_regra`.
+  # Lista completa de regras: https://dart.dev/lints
+  rules:
+    # avoid_print: false  # Descomente para permitir print()
+    # prefer_single_quotes: true  # Descomente para exigir aspas simples
+
+# Mais informações: https://dart.dev/guides/language/analysis-options

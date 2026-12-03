@@ -1,0 +1,58 @@
+# =============================================================================
+# Arquivos que NÃO devem ir para o GitHub
+# =============================================================================
+
+# --- SEGURANÇA: chave de assinatura do APK e senhas (nunca publicar!) -------
+android/key.properties
+*.jks
+*.keystore
+
+# --- Caminhos locais da máquina (cada computador tem o seu) -----------------
+android/local.properties
+
+# --- Arquivos diversos ------------------------------------------------------
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# --- IntelliJ / Android Studio ----------------------------------------------
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# --- Flutter / Dart (gerados automaticamente) -------------------------------
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# --- Android: arquivos gerados pela compilação ------------------------------
+/android/app/debug
+/android/app/profile
+/android/app/release
+android/.gradle/
+android/gradlew
+android/gradlew.bat
+android/gradle/wrapper/gradle-wrapper.jar
+android/**/GeneratedPluginRegistrant.java
+
+# --- Símbolos e ofuscação ---------------------------------------------------
+app.*.symbols
+app.*.map.json
+
+# --- Prévia de widgets ------------------------------------------------------
+.widget_preview/

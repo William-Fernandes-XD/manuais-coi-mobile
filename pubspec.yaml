@@ -1,0 +1,52 @@
+# =============================================================================
+# pubspec.yaml - configuração do projeto Flutter "Manuais COI"
+# =============================================================================
+
+name: manuais_coi
+description: "Manuais COI - procedimentos de campo"
+
+# Impede publicar o pacote por engano no pub.dev (projeto privado).
+publish_to: 'none'
+
+# Versão do app: <nome da versão>+<número do build>.
+# No Android, o nome vira "versionName" e o número vira "versionCode".
+# Aumente o número a cada nova versão para que o celular aceite atualizar.
+version: 1.0.0+1
+
+# Versão mínima do Dart exigida.
+environment:
+  sdk: ^3.14.0
+
+# Bibliotecas usadas pelo aplicativo.
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  # Ícones no estilo iOS.
+  cupertino_icons: ^1.0.8
+
+# Bibliotecas usadas só no desenvolvimento (testes, análise, ícone).
+dev_dependencies:
+  # Gera o ícone do app: dart run flutter_launcher_icons
+  flutter_launcher_icons: ^0.14.0
+  flutter_test:
+    sdk: flutter
+  # Regras de boas práticas de código.
+  flutter_lints: ^6.0.0
+
+flutter:
+  # Inclui a fonte de ícones do Material.
+  uses-material-design: true
+
+  # Imagens empacotadas dentro do app. Ficam dentro de lib/imagens para que
+  # o projeto inteiro (código + imagens) suba junto para o GitHub.
+  assets:
+    - lib/imagens/paineis/
+
+# Configuração do ícone do aplicativo no Android.
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: lib/imagens/icone/icone.png
+  adaptive_icon_background: "#0C6470"
+  adaptive_icon_foreground: lib/imagens/icone/icone_frente.png
