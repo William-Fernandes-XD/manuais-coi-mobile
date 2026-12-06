@@ -56,3 +56,8 @@ app.*.map.json
 
 # --- Prévia de widgets ------------------------------------------------------
 .widget_preview/
+
+# --- Servidor (API) ---------------------------------------------------------
+# Configurações com senhas e chaves do Supabase (nunca publicar!).
+servidor/.env
+servidor/.dart_tool/
