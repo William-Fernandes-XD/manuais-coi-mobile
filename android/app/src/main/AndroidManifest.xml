@@ -1,8 +1,17 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Acesso à internet/rede: o app conversa com a API do COI (pasta servidor/).
+         Sem esta permissão o APK de release não consegue entrar nem enviar
+         o progresso das atividades. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <!-- usesCleartextTraffic="true" permite falar com a API por http:// (sem
+         certificado), como acontece numa rede interna do COI. Se a API for
+         publicada com https://, esta opção pode ser removida. -->
     <application
         android:label="Manuais COI"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        android:icon="@mipmap/ic_launcher"
+        android:usesCleartextTraffic="true">
         <activity
             android:name=".MainActivity"
             android:exported="true"

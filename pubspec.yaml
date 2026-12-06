@@ -11,7 +11,7 @@ publish_to: 'none'
 # Versão do app: <nome da versão>+<número do build>.
 # No Android, o nome vira "versionName" e o número vira "versionCode".
 # Aumente o número a cada nova versão para que o celular aceite atualizar.
-version: 1.0.0+1
+version: 1.1.0+2
 
 # Versão mínima do Dart exigida.
 environment:
@@ -24,6 +24,12 @@ dependencies:
   material_ui: ^1.1.0
   # Ícones no estilo iOS.
   cupertino_icons: ^1.0.8
+  # Chamadas HTTP para a API (pasta servidor/).
+  http: ^1.6.0
+  # Acompanhamento em tempo real (websocket).
+  web_socket_channel: ^3.0.3
+  # Guarda a sessão e o progresso pendente no celular.
+  shared_preferences: ^2.5.6
 
 # Bibliotecas usadas só no desenvolvimento (testes, análise, ícone).
 dev_dependencies:
@@ -38,15 +44,14 @@ flutter:
   # Inclui a fonte de ícones do Material.
   uses-material-design: true
 
-  # Imagens empacotadas dentro do app. Ficam dentro de lib/imagens para que
-  # o projeto inteiro (código + imagens) suba junto para o GitHub.
+  # Imagens empacotadas dentro do app (fotos dos painéis dos religadores).
   assets:
-    - lib/imagens/paineis/
+    - assets/imagens/paineis/
 
 # Configuração do ícone do aplicativo no Android.
 flutter_launcher_icons:
   android: true
   ios: false
-  image_path: lib/imagens/icone/icone.png
+  image_path: assets/imagens/icone/icone.png
   adaptive_icon_background: "#0C6470"
-  adaptive_icon_foreground: lib/imagens/icone/icone_frente.png
+  adaptive_icon_foreground: assets/imagens/icone/icone_frente.png

@@ -1,0 +1,32 @@
+# =============================================================================
+# pubspec.yaml - configuração da API do Manuais COI
+# Projeto Dart separado do aplicativo. Roda no computador servidor do COI.
+# =============================================================================
+
+name: servidor_manuais_coi
+description: "API do Manuais COI: login, usuários e acompanhamento das atividades em tempo real."
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  # Hash e conferência de senhas.
+  bcrypt: ^1.2.2
+  # Geração e validação dos tokens de acesso (JWT).
+  dart_jsonwebtoken: ^3.4.1
+  # Leitura do arquivo .env.
+  dotenv: ^4.2.0
+  # Servidor HTTP, rotas e websocket.
+  shelf: ^1.4.3
+  shelf_router: ^1.1.5
+  shelf_web_socket: ^3.0.0
+  # Acesso ao banco de dados no Supabase.
+  supabase: ^2.16.5
+  web_socket_channel: ^3.0.3
+
+dev_dependencies:
+  http: ^1.6.0
+  lints: ^6.0.0
+  test: ^1.25.0
